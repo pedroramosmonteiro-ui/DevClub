@@ -1,6 +1,10 @@
 # DevClub
 
-Comunidade em português para compartilhar projetos e discutir desenvolvimento. Leia as publicações sem conta ou faça um cadastro local para publicar, comentar e curtir.
+**[Abrir o DevClub no navegador](https://devclub-pedrocas.speedyivy2048.chatgpt.site/)**
+
+Comunidade em português para compartilhar projetos e discutir desenvolvimento. Qualquer pessoa pode ler o feed, buscar por tags e salvar posts no navegador.
+
+Para publicar, comentar ou curtir no site, clique em **Entrar com o ChatGPT** e escolha um nome de exibição e um usuário públicos. A versão online usa o ChatGPT Sites e um banco compartilhado no Cloudflare D1. A versão local deste repositório usa contas próprias e um banco separado.
 
 ![DevClub com o feed de projetos, as discussões e os assuntos em alta](./preview.png)
 
@@ -16,7 +20,7 @@ npm start
 
 Se baixou o ZIP, extraia a pasta, abra o terminal nela e execute `node server.js`. Acesse **[http://127.0.0.1:3000](http://127.0.0.1:3000)**. Para encerrar, pressione Ctrl+C.
 
-## Experimente
+## Experimente na versão local
 
 1. Abra **Entrar → Criar conta**. O cadastro é próprio do DevClub, sem vínculo com o GitHub.
 2. Clique em **Publicar**, escolha **Projeto** ou **Discussão** e adicione até cinco tags. Projetos aceitam um link HTTP ou HTTPS.
@@ -52,4 +56,4 @@ node server.js
 
 ### Limites
 
-A configuração padrão atende apenas o computador local. O GitHub armazena o código. Para compartilhar a comunidade entre máquinas, hospede uma instância do servidor com armazenamento persistente. Links de publicações só funcionam para quem tem acesso à mesma instância. Antes de abrir a comunidade ao público, configure HTTPS, backups, moderação e limites de uso. O feed atual carrega todas as publicações de uma vez e foi pensado para grupos pequenos.
+Posts e contas locais ficam no seu computador. Para compartilhar uma publicação com outras pessoas, crie o post no site e use **Compartilhar**. Os favoritos ficam no navegador. O feed carrega todas as publicações de uma vez e foi pensado para grupos pequenos.
