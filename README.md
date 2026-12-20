@@ -1,10 +1,12 @@
 # DevClub
 
-**[Abrir o DevClub no navegador](https://devclub-pedrocas.speedyivy2048.chatgpt.site/)**
+**[Abrir o DevClub no navegador](https://devclub.pedrocas-dev.workers.dev/)**
 
 Comunidade em português para compartilhar projetos e discutir desenvolvimento. Qualquer pessoa pode ler o feed, buscar por tags e salvar posts no navegador.
 
-Para publicar, comentar ou curtir no site, clique em **Entrar com o ChatGPT** e escolha um nome de exibição e um usuário públicos. A versão online usa o ChatGPT Sites e um banco compartilhado no Cloudflare D1. A versão local deste repositório usa contas próprias e um banco separado.
+Para publicar, comentar ou curtir, abra **Entrar → Criar conta** e escolha um nome de exibição, um usuário e uma senha. O cadastro é do próprio DevClub. Você pode usar um apelido. Guarde sua senha, pois não há recuperação por e-mail.
+
+A versão online usa Cloudflare Workers e D1. O site e a cópia local mantêm contas e publicações separadas.
 
 ![DevClub com o feed de projetos, as discussões e os assuntos em alta](./preview.png)
 
