@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <title>DevClub · Comunidade de desenvolvimento</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img alt="" src="/logo.svg" width="36">DevClub</a>
+      <label class="search">
+        <span data-icon="search"></span>
+        <input type="search" id="query" aria-label="Buscar na comunidade" placeholder="Buscar na comunidade" maxlength="130" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <div class="actions">
+        <button id="account" class="button">Entrar</button>
+        <button id="publish" class="button accent"><span data-icon="plus"></span>Publicar</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-label="Publicações">
+      <div class="spread">
+        <h1>Comunidade</h1>
+        <label class="order">
+          <select id="sort" aria-label="Ordenar publicações">
+            <option value="new">Mais recentes</option>
+            <option value="likes">Mais curtidas</option>
+            <option value="comments">Mais respostas</option>
+          </select>
+          <span data-icon="down"></span>
+        </label>
+      </div>
+      <nav id="tabs" aria-label="Filtrar publicações">
+        <button data-tab="all" aria-pressed="true"><span data-icon="layers"></span>Tudo</button>
+        <button data-tab="project"><span data-icon="folder"></span>Projetos</button>
+        <button data-tab="discussion"><span data-icon="chat"></span>Discussões</button>
+        <button data-tab="saved"><span data-icon="bookmark"></span>Salvos</button>
+      </nav>
+      <div id="feed" aria-live="polite"><p>Carregando publicações…</p></div>
+    </section>
+    <aside>
+      <section class="panel"><h2><span data-icon="trend"></span>Assuntos em alta</h2><div id="topics"></div></section>
+      <section class="panel"><h2><span data-icon="people"></span>Pessoas da comunidade</h2><div id="people"></div></section>
+    </aside>
+  </main>
+  <dialog id="modal" aria-labelledby="heading">
+    <div class="spread"><h2 id="heading"></h2><button id="close" aria-label="Fechar"><span data-icon="x"></span></button></div>
+    <form id="form"></form>
+  </dialog>
+  <div role="status" id="notice" hidden></div>
+</body>
+</html>
